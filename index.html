@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>A Letter For You</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    text-align:center;
+    background:#ffe6f0;
+    margin-top:100px;
+}
+
+#question{
+    display:none;
+    margin-top:30px;
+}
+
+button{
+    padding:12px 25px;
+    font-size:18px;
+    margin:10px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+#yes{
+    background:#ff4d6d;
+    color:white;
+}
+
+#no{
+    background:#999;
+    color:white;
+}
+
+#celebrate{
+    display:none;
+    font-size:28px;
+    margin-top:20px;
+}
+
+#retry{
+    display:none;
+    font-size:22px;
+    margin-top:20px;
+}
+</style>
+
+<script>
+function showQuestion(){
+    document.getElementById("question").style.display = "block";
+}
+
+function celebrate(){
+    document.getElementById("celebrate").style.display = "block";
+}
+
+function noPressed(){
+    document.getElementById("retry").style.display = "block";
+}
+</script>
+
+</head>
+
+<body onclick="showQuestion()">
+
+<h1>Dear Nhlamolo</h1>
+
+<p>
+I made something small for you.  
+Tap anywhere on the screen to continue.
+</p>
+
+<div id="question">
+<h2>Will you be my girlfriend nhlamolo?</h2>
+
+<button id="yes" onclick="celebrate()">YES</button>
+<button id="no" onclick="noPressed()">NO</button>
+</div>
+
+<div id="celebrate">
+ I'm really happy you said yes 
+</div>
+
+<div id="retry">
+That answer seems incorrect... please try again.
+</div>
+
+</body>
+</html>
